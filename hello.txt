@@ -1,4 +1,4 @@
-Hello, I am learning Git and GitHub!
+Hello from main branch
 I am learning commands
 Practising git rn
 
