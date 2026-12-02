@@ -1,1 +1,1 @@
-Hello, I am learning cute git!
+Hello, I am learning Git and GitHub!
