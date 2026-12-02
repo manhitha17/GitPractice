@@ -1,4 +1,4 @@
-Hello from main conflict test
+Hello from both Branches
 I am learning commands
 Practising git rn
 
