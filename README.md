@@ -4,11 +4,15 @@
 
 \## About
 
+
+
 This repository is created to practise Git and GitHub.
 
 
 
 \## Topics Covered
+
+
 
 \- Git basics
 
@@ -26,11 +30,11 @@ This repository is created to practise Git and GitHub.
 
 \## Technologies Used
 
+
+
 \- Git
 
 \- GitHub
-
-
 
 
 
@@ -55,8 +59,6 @@ I am learning Git, GitHub and Markdown.
 
 
 To understand Markdown formatting.
-
-
 
 
 
